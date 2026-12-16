@@ -1,8 +1,10 @@
 # Unity Performance Profiler
 
-![type](https://img.shields.io/badge/type-Unity%20runtime%20profiler-blue) ![tech](https://img.shields.io/badge/tech-C%23%20%2F%20Unity-black) ![status](https://img.shields.io/badge/status-active-green)
+![Unity Runtime Profiler Overlay](https://img.shields.io/badge/type-Unity%20runtime%20profiler-blue) ![C# and Unity](https://img.shields.io/badge/tech-C%23%20%2F%20Unity-black) ![Project Status: Active](https://img.shields.io/badge/status-active-green)
 
-**Unity Performance Profiler** is a lightweight runtime profiler overlay for Unity that displays FPS, memory, garbage collection, draw calls, and rendered object information during development builds.
+**Unity Performance Profiler** is a lightweight runtime profiler overlay for Unity that tracks FPS, frame time, memory allocation, garbage collection (GC) spikes, draw calls, and rendered object counts during development builds with minimal overhead. Project page: [aybarsbarut.com](https://www.aybarsbarut.com/projects/unity-performance-profiler).
+
+**Türkçe Özet:** Unity geliştirme derlemelerinde FPS, bellek tahsisi, Garbage Collection (GC) sıçramaları ve draw call metriklerini düşük ek yükle izleyen hafif çalışma zamanı performans arayüzüdür.
 
 Designed for Unity developers, QA testers, VR/mobile teams, and anyone who needs quick runtime performance visibility without opening the full Unity Profiler.
 
@@ -22,14 +24,6 @@ Copy `SimpleProfiler.cs` or `AdvancedVRProfiler.cs` into your Unity project and 
 ## Usage
 
 Enter Play Mode or run a development build. The profiler overlay appears in the configured screen position and reports runtime stats.
-
-## SEO Keywords
-
-Unity runtime profiler, Unity FPS monitor, Unity memory profiler overlay, Unity performance debugging, Unity development build profiler, Unity VR profiler
-
-## GitHub Topics
-
-`unity`, `profiler`, `performance`, `fps-monitor`, `memory-management`, `csharp`, `gamedev`
 
 ## Repository
 
